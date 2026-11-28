@@ -95,7 +95,7 @@ RexVault/
 ### 1. Clone repositori
 
 ```bash
-git clone https://github.com/USERNAME/RexVault.git
+git clone https://github.com/indramf/RexVault.git
 cd RexVault
 ```
 
