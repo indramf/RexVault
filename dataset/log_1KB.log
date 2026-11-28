@@ -1,0 +1,15 @@
+{"ts": 1790000000, "lvl": "WARN", "ip": "10.0.40.138", "msg": "data"}
+{"ts": 1790000001, "lvl": "WARN", "ip": "10.0.8.76", "msg": "kunci"}
+{"ts": 1790000002, "lvl": "ERROR", "ip": "10.0.31.153", "msg": "privat"}
+{"ts": 1790000003, "lvl": "WARN", "ip": "10.0.174.167", "msg": "akses"}
+{"ts": 1790000004, "lvl": "WARN", "ip": "10.0.115.223", "msg": "jaringan"}
+{"ts": 1790000005, "lvl": "WARN", "ip": "10.0.210.13", "msg": "data"}
+{"ts": 1790000006, "lvl": "WARN", "ip": "10.0.19.253", "msg": "algoritma"}
+{"ts": 1790000007, "lvl": "INFO", "ip": "10.0.211.54", "msg": "berkas"}
+{"ts": 1790000008, "lvl": "INFO", "ip": "10.0.112.75", "msg": "akses"}
+{"ts": 1790000009, "lvl": "WARN", "ip": "10.0.108.37", "msg": "transaksi"}
+{"ts": 1790000010, "lvl": "ERROR", "ip": "10.0.66.26", "msg": "sistem"}
+{"ts": 1790000011, "lvl": "ERROR", "ip": "10.0.95.173", "msg": "cloud"}
+{"ts": 1790000012, "lvl": "INFO", "ip": "10.0.85.108", "msg": "server"}
+{"ts": 1790000013, "lvl": "WARN", "ip": "10.0.42.185", "msg": "integritas"}
+{"ts": 179

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="650" viewBox="0 0 1100 650">
+<rect width="100%" height="100%" fill="white"/>
+<text x="550" y="38" text-anchor="middle" font-size="25" font-weight="bold">Keberhasilan Deteksi Manipulasi</text>
+<text x="550" y="67" text-anchor="middle" font-size="14" fill="#555">Persentase percobaan manipulasi yang terdeteksi</text>
+<line x1="115" y1="510.0" x2="1040" y2="510.0" stroke="#ddd"/>
+<text x="103" y="515.0" text-anchor="end" font-size="12">0.00</text>
+<line x1="115" y1="431.0" x2="1040" y2="431.0" stroke="#ddd"/>
+<text x="103" y="436.0" text-anchor="end" font-size="12">20.00</text>
+<line x1="115" y1="352.0" x2="1040" y2="352.0" stroke="#ddd"/>
+<text x="103" y="357.0" text-anchor="end" font-size="12">40.00</text>
+<line x1="115" y1="273.0" x2="1040" y2="273.0" stroke="#ddd"/>
+<text x="103" y="278.0" text-anchor="end" font-size="12">60.00</text>
+<line x1="115" y1="194.0" x2="1040" y2="194.0" stroke="#ddd"/>
+<text x="103" y="199.0" text-anchor="end" font-size="12">80.00</text>
+<line x1="115" y1="115.0" x2="1040" y2="115.0" stroke="#ddd"/>
+<text x="103" y="120.0" text-anchor="end" font-size="12">100.00</text>
+<line x1="115" y1="115" x2="115" y2="510" stroke="#555"/>
+<line x1="115" y1="510" x2="1040" y2="510" stroke="#555"/>
+<text x="166.38888888888889" y="535" text-anchor="middle" font-size="12">Magic</text>
+<rect x="148.89" y="115.00" width="35.00" height="395.00" fill="#32965A"/>
+<text x="269.16666666666663" y="535" text-anchor="middle" font-size="12">Panjang kunci</text>
+<rect x="251.67" y="115.00" width="35.00" height="395.00" fill="#32965A"/>
+<text x="371.94444444444446" y="535" text-anchor="middle" font-size="12">Wrapped key</text>
+<rect x="354.44" y="115.00" width="35.00" height="395.00" fill="#32965A"/>
+<text x="474.7222222222222" y="535" text-anchor="middle" font-size="12">IV</text>
+<rect x="457.22" y="115.00" width="35.00" height="395.00" fill="#32965A"/>
+<text x="577.5" y="535" text-anchor="middle" font-size="12">Ciphertext</text>
+<rect x="560.00" y="115.00" width="35.00" height="395.00" fill="#32965A"/>
+<text x="680.2777777777777" y="535" text-anchor="middle" font-size="12">Tag GCM</text>
+<rect x="662.78" y="115.00" width="35.00" height="395.00" fill="#32965A"/>
+<text x="783.0555555555555" y="535" text-anchor="middle" font-size="12">Kunci privat</text>
+<rect x="765.56" y="115.00" width="35.00" height="395.00" fill="#32965A"/>
+<text x="885.8333333333333" y="535" text-anchor="middle" font-size="12">Truncation</text>
+<rect x="868.33" y="115.00" width="35.00" height="395.00" fill="#32965A"/>
+<text x="988.6111111111111" y="535" text-anchor="middle" font-size="12">Tukar header</text>
+<rect x="971.11" y="115.00" width="35.00" height="395.00" fill="#32965A"/>
+<text x="575" y="555" text-anchor="middle" font-size="14">Ukuran kunci RSA</text>
+<text x="25" y="315" font-size="13">Persentase (%)</text>
+<rect x="440.0" y="590" width="16" height="16" fill="#32965A"/>
+<text x="463.0" y="603" font-size="12">Terdeteksi (%)</text>
+</svg>

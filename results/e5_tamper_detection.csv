@@ -1,0 +1,10 @@
+skenario,percobaan,terdeteksi,persen
+flip 1 bit: magic (4 B),1000,1000,100.0
+flip 1 bit: panjang kunci (2 B),1000,1000,100.0
+flip 1 bit: wrapped key RSA (256 B),1000,1000,100.0
+flip 1 bit: IV (12 B),1000,1000,100.0
+flip 1 bit: ciphertext,1000,1000,100.0
+flip 1 bit: tag GCM (16 B),1000,1000,100.0
+kunci privat salah,100,100,100.0
+pemotongan (truncation),500,500,100.0
+tukar header antar file,1,1,100.0

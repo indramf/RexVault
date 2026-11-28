@@ -1,0 +1,5 @@
+type_1MB,entropy_plain_bpb,entropy_cipher_bpb,chi2_plain,chi2_cipher
+txt,4.1689,7.9998,18252965.9,266.5
+csv,4.4119,7.9998,13773401.2,226.6
+log,4.6362,7.9998,16989628.8,277.7
+bin,7.9998,7.9998,247.1,244.8

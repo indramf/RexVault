@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="650" viewBox="0 0 1100 650">
+<rect width="100%" height="100%" fill="white"/>
+<text x="550" y="38" text-anchor="middle" font-size="25" font-weight="bold">Pengaruh Ukuran Kunci RSA</text>
+<text x="550" y="67" text-anchor="middle" font-size="14" fill="#555">Perbandingan waktu operasi RSA</text>
+<line x1="115" y1="510.0" x2="1040" y2="510.0" stroke="#ddd"/>
+<text x="103" y="515.0" text-anchor="end" font-size="12">0.01</text>
+<line x1="115" y1="431.0" x2="1040" y2="431.0" stroke="#ddd"/>
+<text x="103" y="436.0" text-anchor="end" font-size="12">0.1</text>
+<line x1="115" y1="352.0" x2="1040" y2="352.0" stroke="#ddd"/>
+<text x="103" y="357.0" text-anchor="end" font-size="12">1</text>
+<line x1="115" y1="273.0" x2="1040" y2="273.0" stroke="#ddd"/>
+<text x="103" y="278.0" text-anchor="end" font-size="12">10</text>
+<line x1="115" y1="194.0" x2="1040" y2="194.0" stroke="#ddd"/>
+<text x="103" y="199.0" text-anchor="end" font-size="12">100</text>
+<line x1="115" y1="115.0" x2="1040" y2="115.0" stroke="#ddd"/>
+<text x="103" y="120.0" text-anchor="end" font-size="12">1000</text>
+<line x1="115" y1="115" x2="115" y2="510" stroke="#555"/>
+<line x1="115" y1="510" x2="1040" y2="510" stroke="#555"/>
+<text x="269.16666666666663" y="535" text-anchor="middle" font-size="12">2048 bit</text>
+<rect x="211.67" y="230.12" width="35.00" height="279.88" fill="#2878B5"/>
+<rect x="251.67" y="478.56" width="35.00" height="31.44" fill="#E87524"/>
+<rect x="291.67" y="369.42" width="35.00" height="140.58" fill="#32965A"/>
+<text x="577.5" y="535" text-anchor="middle" font-size="12">3072 bit</text>
+<rect x="520.00" y="184.63" width="35.00" height="325.37" fill="#2878B5"/>
+<rect x="560.00" y="457.27" width="35.00" height="52.73" fill="#E87524"/>
+<rect x="600.00" y="331.02" width="35.00" height="178.98" fill="#32965A"/>
+<text x="885.8333333333333" y="535" text-anchor="middle" font-size="12">4096 bit</text>
+<rect x="828.33" y="166.59" width="35.00" height="343.41" fill="#2878B5"/>
+<rect x="868.33" y="440.19" width="35.00" height="69.81" fill="#E87524"/>
+<rect x="908.33" y="302.57" width="35.00" height="207.43" fill="#32965A"/>
+<text x="575" y="555" text-anchor="middle" font-size="14">Ukuran kunci RSA</text>
+<text x="25" y="315" font-size="13">Waktu (ms, skala logaritmik)</text>
+<rect x="220.0" y="590" width="16" height="16" fill="#2878B5"/>
+<text x="243.0" y="603" font-size="12">Key generation</text>
+<rect x="440.0" y="590" width="16" height="16" fill="#E87524"/>
+<text x="463.0" y="603" font-size="12">Wrap</text>
+<rect x="660.0" y="590" width="16" height="16" fill="#32965A"/>
+<text x="683.0" y="603" font-size="12">Unwrap</text>
+</svg>

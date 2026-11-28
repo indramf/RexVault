@@ -1,0 +1,8 @@
+check,pass
+unauth_upload_401,True
+wrong_password_401,True
+weak_rsa1024_rejected,True
+cross_user_download_404,True
+plaintext_upload_rejected_400,True
+plaintext_not_in_storage,True
+storage_tamper_detected_by_server_500,True

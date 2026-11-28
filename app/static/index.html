@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hybrid Crypto Storage</title>
+<style>
+  :root { --bg:#f6f8fb; --card:#fff; --ink:#1b2430; --mut:#5d6b7c; --acc:#0b6e8a; --bad:#b3261e; --ok:#1b7a43; --line:#dde3ea; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#10161d; --card:#18212b; --ink:#e6edf3; --mut:#9aa8b8; --acc:#4cc2e0; --bad:#ff8a80; --ok:#6fd49a; --line:#2a3745; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; font:15px/1.5 system-ui, sans-serif; background:var(--bg); color:var(--ink); }
+  main { max-width: 860px; margin: 0 auto; padding: 24px 16px 64px; }
+  h1 { font-size: 22px; margin: 0 0 4px; } .sub { color: var(--mut); margin-bottom: 20px; }
+  section { background: var(--card); border:1px solid var(--line); border-radius: 12px; padding: 16px 18px; margin-bottom: 16px; }
+  h2 { font-size: 16px; margin: 0 0 10px; }
+  input, button { font: inherit; padding: 8px 10px; border-radius: 8px; border:1px solid var(--line); background: var(--bg); color: var(--ink); }
+  button { cursor:pointer; background: var(--acc); color:#fff; border:0; } button.sec { background: transparent; color: var(--acc); border:1px solid var(--acc); }
+  button:disabled { opacity:.5; cursor: default; }
+  .row { display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin: 6px 0; }
+  table { width:100%; border-collapse: collapse; font-size: 14px; } th,td { text-align:left; padding:6px 4px; border-bottom:1px solid var(--line); }
+  .mut { color: var(--mut); font-size: 13px; } .ok { color: var(--ok); } .bad { color: var(--bad); }
+  code { word-break: break-all; font-size: 12px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Hybrid Crypto Storage</h1>
+  <div class="sub">AES-256-GCM (data) + RSA-OAEP 2048 (kunci). Enkripsi &amp; dekripsi terjadi di browser; server hanya menyimpan ciphertext.</div>
+
+  <section id="auth">
+    <h2>1. Akun &amp; kunci</h2>
+    <div class="row">
+      <input id="u" placeholder="username" autocomplete="username">
+      <input id="p" type="password" placeholder="password (min. 8)" autocomplete="current-password">
+      <button id="btnReg">Daftar + buat kunci RSA</button>
+      <button id="btnLogin" class="sec">Login</button>
+    </div>
+    <div class="mut">Saat mendaftar, pasangan kunci RSA dibuat di browser. <b>Kunci privat</b> diunduh sebagai file .pem dan tidak dikirim ke server. Simpan baik-baik: tanpa kunci privat, file tidak bisa dibuka.</div>
+    <div id="authMsg" class="mut"></div>
+  </section>
+
+  <section id="work" hidden>
+    <h2>2. Unggah file (dienkripsi di browser)</h2>
+    <div class="row"><input id="fileIn" type="file"><button id="btnUp">Enkripsi &amp; unggah</button></div>
+    <div id="upMsg" class="mut"></div>
+
+    <h2 style="margin-top:18px">3. Muat kunci privat (untuk mengunduh &amp; mendekripsi)</h2>
+    <div class="row"><input id="privIn" type="file" accept=".pem"></div>
+    <div id="keyMsg" class="mut">Kunci privat belum dimuat. File hanya dibaca di memori browser.</div>
+
+    <h2 style="margin-top:18px">4. File saya</h2>
+    <table><thead><tr><th>Nama</th><th>Asli</th><th>Terenkripsi</th><th>SHA-256 ciphertext</th><th></th></tr></thead>
+    <tbody id="rows"></tbody></table>
+    <div id="dlMsg" class="mut"></div>
+    <div class="row"><button id="btnOut" class="sec">Logout</button></div>
+  </section>
+</main>
+<script src="/static/hybrid.js"></script>
+<script>
+const $ = (id) => document.getElementById(id);
+const H = window.HybridCrypto;
+let pubKey = null, privKey = null;
+const fmt = (n) => n < 1024 ? n + " B" : n < 1048576 ? (n/1024).toFixed(1) + " KB" : (n/1048576).toFixed(2) + " MB";
+const api = async (url, opt = {}) => {
+  const r = await fetch(url, opt); const j = r.headers.get("content-type")?.includes("json") ? await r.json() : r;
+  if (!r.ok) throw new Error(j.error || r.statusText); return j;
+};
+const saveBlob = (data, name) => { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([data])); a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 2000); };
+
+$("btnReg").onclick = async () => {
+  try {
+    $("authMsg").textContent = "Membuat kunci RSA-2048 di browser...";
+    const kp = await H.generateKeyPair(2048);
+    await api("/api/register", { method: "POST", headers: {"Content-Type":"application/json"},
+      body: JSON.stringify({ username: $("u").value, password: $("p").value, public_key: kp.publicPem }) });
+    saveBlob(kp.privatePem, $("u").value + "_private.pem");
+    privKey = kp.privateKey;
+    $("authMsg").innerHTML = '<span class="ok">Terdaftar. File kunci privat sudah diunduh - simpan aman.</span>';
+    await login();
+  } catch (e) { $("authMsg").innerHTML = '<span class="bad">' + e.message + "</span>"; }
+};
+$("btnLogin").onclick = () => login().catch(e => $("authMsg").innerHTML = '<span class="bad">' + e.message + "</span>");
+async function login() {
+  const j = await api("/api/login", { method: "POST", headers: {"Content-Type":"application/json"},
+    body: JSON.stringify({ username: $("u").value, password: $("p").value }) });
+  pubKey = await H.importPublic(j.public_key);
+  $("auth").hidden = true; $("work").hidden = false;
+  if (privKey) $("keyMsg").innerHTML = '<span class="ok">Kunci privat aktif di memori.</span>';
+  refresh();
+}
+$("btnOut").onclick = async () => { await api("/api/logout", { method: "POST" }); location.reload(); };
+
+$("privIn").onchange = async (e) => {
+  try { privKey = await H.importPrivate(await e.target.files[0].text()); $("keyMsg").innerHTML = '<span class="ok">Kunci privat dimuat.</span>'; }
+  catch { $("keyMsg").innerHTML = '<span class="bad">File kunci tidak valid.</span>'; }
+};
+
+$("btnUp").onclick = async () => {
+  const f = $("fileIn").files[0]; if (!f) return;
+  try {
+    const t0 = performance.now();
+    const blob = await H.encrypt(new Uint8Array(await f.arrayBuffer()), pubKey);
+    const t1 = performance.now();
+    const fd = new FormData(); fd.append("file", new Blob([blob]), "x"); fd.append("name", f.name); fd.append("plain_size", f.size);
+    await api("/api/files", { method: "POST", body: fd });
+    $("upMsg").innerHTML = `<span class="ok">Terunggah.</span> Enkripsi ${(t1 - t0).toFixed(0)} ms, ukuran ${fmt(f.size)} -> ${fmt(blob.length)}.`;
+    refresh();
+  } catch (e) { $("upMsg").innerHTML = '<span class="bad">' + e.message + "</span>"; }
+};
+
+async function refresh() {
+  const { files } = await api("/api/files"); const tb = $("rows"); tb.innerHTML = "";
+  for (const f of files) {
+    const tr = document.createElement("tr");
+    tr.innerHTML = `<td></td><td>${fmt(f.plain_size)}</td><td>${fmt(f.enc_size)}</td><td><code>${f.sha256.slice(0, 16)}...</code></td><td></td>`;
+    tr.children[0].textContent = f.name;
+    const b1 = Object.assign(document.createElement("button"), { textContent: "Unduh & dekripsi" });
+    const b2 = Object.assign(document.createElement("button"), { textContent: "Hapus", className: "sec" });
+    b1.onclick = async () => {
+      if (!privKey) { $("dlMsg").innerHTML = '<span class="bad">Muat kunci privat dulu (langkah 3).</span>'; return; }
+      try {
+        const enc = new Uint8Array(await (await api(`/api/files/${f.id}/download`)).arrayBuffer());
+        const t0 = performance.now(); const plain = await H.decrypt(enc, privKey);
+        saveBlob(plain, f.name);
+        $("dlMsg").innerHTML = `<span class="ok">Dekripsi berhasil</span> (${(performance.now() - t0).toFixed(0)} ms, tag GCM valid).`;
+      } catch (e) { $("dlMsg").innerHTML = '<span class="bad">' + e.message + "</span>"; }
+    };
+    b2.onclick = async () => { await api(`/api/files/${f.id}`, { method: "DELETE" }); refresh(); };
+    tr.children[4].append(b1, " ", b2); tb.append(tr);
+  }
+}
+</script>
+</body>
+</html>

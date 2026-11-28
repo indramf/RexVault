@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="650" viewBox="0 0 1100 650">
+<rect width="100%" height="100%" fill="white"/>
+<text x="550" y="38" text-anchor="middle" font-size="25" font-weight="bold">Performa Integrasi Server</text>
+<text x="550" y="67" text-anchor="middle" font-size="14" fill="#555">Waktu upload dan download file terenkripsi</text>
+<line x1="115" y1="510.0" x2="1040" y2="510.0" stroke="#ddd"/>
+<text x="103" y="515.0" text-anchor="end" font-size="12">0.00</text>
+<line x1="115" y1="431.0" x2="1040" y2="431.0" stroke="#ddd"/>
+<text x="103" y="436.0" text-anchor="end" font-size="12">20.41</text>
+<line x1="115" y1="352.0" x2="1040" y2="352.0" stroke="#ddd"/>
+<text x="103" y="357.0" text-anchor="end" font-size="12">40.82</text>
+<line x1="115" y1="273.0" x2="1040" y2="273.0" stroke="#ddd"/>
+<text x="103" y="278.0" text-anchor="end" font-size="12">61.24</text>
+<line x1="115" y1="194.0" x2="1040" y2="194.0" stroke="#ddd"/>
+<text x="103" y="199.0" text-anchor="end" font-size="12">81.65</text>
+<line x1="115" y1="115.0" x2="1040" y2="115.0" stroke="#ddd"/>
+<text x="103" y="120.0" text-anchor="end" font-size="12">102.06</text>
+<line x1="115" y1="115" x2="115" y2="510" stroke="#555"/>
+<line x1="115" y1="510" x2="1040" y2="510" stroke="#555"/>
+<text x="230.625" y="535" text-anchor="middle" font-size="12">1KB</text>
+<rect x="193.12" y="166.52" width="35.00" height="343.48" fill="#2878B5"/>
+<rect x="233.12" y="489.60" width="35.00" height="20.40" fill="#E87524"/>
+<text x="461.875" y="535" text-anchor="middle" font-size="12">100KB</text>
+<rect x="424.38" y="450.63" width="35.00" height="59.37" fill="#2878B5"/>
+<rect x="464.38" y="490.57" width="35.00" height="19.43" fill="#E87524"/>
+<text x="693.125" y="535" text-anchor="middle" font-size="12">1MB</text>
+<rect x="655.62" y="410.54" width="35.00" height="99.46" fill="#2878B5"/>
+<rect x="695.62" y="488.56" width="35.00" height="21.44" fill="#E87524"/>
+<text x="924.375" y="535" text-anchor="middle" font-size="12">10MB</text>
+<rect x="886.88" y="285.10" width="35.00" height="224.90" fill="#2878B5"/>
+<rect x="926.88" y="459.11" width="35.00" height="50.89" fill="#E87524"/>
+<text x="575" y="555" text-anchor="middle" font-size="14">Ukuran kunci RSA</text>
+<text x="25" y="315" font-size="13">Waktu (ms)</text>
+<rect x="330.0" y="590" width="16" height="16" fill="#2878B5"/>
+<text x="353.0" y="603" font-size="12">Upload</text>
+<rect x="550.0" y="590" width="16" height="16" fill="#E87524"/>
+<text x="573.0" y="603" font-size="12">Download</text>
+</svg>

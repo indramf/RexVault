@@ -1,0 +1,5 @@
+size,plain_bytes,stored_bytes,upload_ms,download_ms,decrypt_hash_ok
+1KB,1024,1314,88.75,5.27,True
+100KB,102400,102690,15.34,5.02,True
+1MB,1048576,1048866,25.7,5.54,True
+10MB,10485760,10486050,58.11,13.15,True

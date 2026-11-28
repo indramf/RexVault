@@ -1,0 +1,36 @@
+{
+  "environment": {
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "cpu_count": 8,
+    "cryptography": "50.0.2",
+    "date": "2026-11-28"
+  },
+  "e1_all_integrity_ok": true,
+  "e1_files": 20,
+  "rsa_only_10MB_est_enc_s": 1.4,
+  "rsa_only_10MB_est_dec_s": 35.5,
+  "e5_all_detected": true,
+  "iv_test": {
+    "samples": 1000000,
+    "unique": 1000000,
+    "collisions": 0,
+    "birthday_p_approx": 6.310880930880853e-18
+  },
+  "ciphertext_hamming_pct_same_plaintext": 50.051,
+  "chi2_critical_255df_p05": 293.25,
+  "e7_checks_all_pass": true,
+  "e7_checks": {
+    "unauth_upload_401": true,
+    "wrong_password_401": true,
+    "weak_rsa1024_rejected": true,
+    "cross_user_download_404": true,
+    "plaintext_upload_rejected_400": true,
+    "plaintext_not_in_storage": true,
+    "storage_tamper_detected_by_server_500": true
+  },
+  "files": {
+    "e1": 20,
+    "e5_trials": 6601
+  }
+}

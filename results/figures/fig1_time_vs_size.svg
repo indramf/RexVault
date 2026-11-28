@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="650" viewBox="0 0 1100 650">
+<rect width="100%" height="100%" fill="white"/>
+<text x="550" y="38" text-anchor="middle" font-size="25" font-weight="bold">Performa Enkripsi dan Dekripsi</text>
+<text x="550" y="67" text-anchor="middle" font-size="14" fill="#555">Rata-rata waktu empat tipe file</text>
+<line x1="115" y1="510.0" x2="1040" y2="510.0" stroke="#ddd"/>
+<text x="103" y="515.0" text-anchor="end" font-size="12">0.00</text>
+<line x1="115" y1="431.0" x2="1040" y2="431.0" stroke="#ddd"/>
+<text x="103" y="436.0" text-anchor="end" font-size="12">2.80</text>
+<line x1="115" y1="352.0" x2="1040" y2="352.0" stroke="#ddd"/>
+<text x="103" y="357.0" text-anchor="end" font-size="12">5.60</text>
+<line x1="115" y1="273.0" x2="1040" y2="273.0" stroke="#ddd"/>
+<text x="103" y="278.0" text-anchor="end" font-size="12">8.40</text>
+<line x1="115" y1="194.0" x2="1040" y2="194.0" stroke="#ddd"/>
+<text x="103" y="199.0" text-anchor="end" font-size="12">11.20</text>
+<line x1="115" y1="115.0" x2="1040" y2="115.0" stroke="#ddd"/>
+<text x="103" y="120.0" text-anchor="end" font-size="12">14.00</text>
+<line x1="115" y1="115" x2="115" y2="510" stroke="#555"/>
+<line x1="115" y1="510" x2="1040" y2="510" stroke="#555"/>
+<text x="207.5" y="535" text-anchor="middle" font-size="12">1 KB</text>
+<rect x="170.00" y="508.72" width="35.00" height="1.28" fill="#2878B5"/>
+<rect x="210.00" y="487.02" width="35.00" height="22.98" fill="#E87524"/>
+<text x="392.5" y="535" text-anchor="middle" font-size="12">10 KB</text>
+<rect x="355.00" y="508.54" width="35.00" height="1.46" fill="#2878B5"/>
+<rect x="395.00" y="491.63" width="35.00" height="18.37" fill="#E87524"/>
+<text x="577.5" y="535" text-anchor="middle" font-size="12">100 KB</text>
+<rect x="540.00" y="507.97" width="35.00" height="2.03" fill="#2878B5"/>
+<rect x="580.00" y="491.40" width="35.00" height="18.60" fill="#E87524"/>
+<text x="762.5" y="535" text-anchor="middle" font-size="12">1 MB</text>
+<rect x="725.00" y="481.46" width="35.00" height="28.54" fill="#2878B5"/>
+<rect x="765.00" y="461.08" width="35.00" height="48.92" fill="#E87524"/>
+<text x="947.5" y="535" text-anchor="middle" font-size="12">10 MB</text>
+<rect x="910.00" y="186.50" width="35.00" height="323.50" fill="#2878B5"/>
+<rect x="950.00" y="166.52" width="35.00" height="343.48" fill="#E87524"/>
+<text x="575" y="555" text-anchor="middle" font-size="14">Ukuran kunci RSA</text>
+<text x="25" y="315" font-size="13">Waktu (ms)</text>
+<rect x="330.0" y="590" width="16" height="16" fill="#2878B5"/>
+<text x="353.0" y="603" font-size="12">Enkripsi</text>
+<rect x="550.0" y="590" width="16" height="16" fill="#E87524"/>
+<text x="573.0" y="603" font-size="12">Dekripsi</text>
+</svg>
