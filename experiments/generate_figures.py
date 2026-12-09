@@ -17,7 +17,7 @@ def read_csv(name):
 
 
 
-def save_chart(filename, title, subtitle, labels, series, ylabel, log_scale=False, y_max=None):
+def save_chart(filename, title, subtitle, labels, series, ylabel, log_scale=False, y_max=None, x_label="Ukuran file"):
     p = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">',
         '<rect width="100%" height="100%" fill="white"/>',
@@ -85,7 +85,7 @@ def save_chart(filename, title, subtitle, labels, series, ylabel, log_scale=Fals
                 f'height="{height:.2f}" fill="{s["color"]}"/>'
             )
 
-    p.append(f'<text x="575" y="555" text-anchor="middle" font-size="14">Ukuran kunci RSA</text>')
+    p.append(f'<text x="575" y="555" text-anchor="middle" font-size="14">{html.escape(x_label)}</text>')
     p.append(f'<text x="25" y="315" font-size="13">{html.escape(ylabel)}</text>')
 
     legend_start = max(120, (W - len(series)*220)/2)
@@ -140,7 +140,7 @@ save_chart(
         {"name": "Enkripsi", "values": [r["enc_MBps"] for r in rows], "color": COLORS[0]},
         {"name": "Dekripsi", "values": [r["dec_MBps"] for r in rows], "color": COLORS[1]}
     ],
-    "Throughput (MB/s)"
+    "Throughput (MiB/s)"
 )
 
 
@@ -282,7 +282,8 @@ save_chart(
         }
     ],
     "Waktu (ms, skala logaritmik)",
-    log_scale=True
+    log_scale=True,
+    x_label="Ukuran kunci RSA (bit)"
 )
 
 
@@ -314,7 +315,8 @@ save_chart(
         }
     ],
     "Persentase (%)",
-    y_max=100
+    y_max=100,
+    x_label="Skenario pengujian"
 )
 
 
@@ -330,7 +332,9 @@ save_chart(
         {"name": "Plaintext", "values": [r["entropy_plain_bpb"] for r in rows], "color": COLORS[0]},
         {"name": "Ciphertext", "values": [r["entropy_cipher_bpb"] for r in rows], "color": COLORS[1]}
     ],
-    "Entropi (bit/byte)"
+    "Entropi (bit/byte)",
+    y_max=8,
+    x_label="Jenis file"
 )
 
 
@@ -346,7 +350,8 @@ save_chart(
         {"name": "Upload", "values": [r["upload_ms"] for r in rows], "color": COLORS[0]},
         {"name": "Download", "values": [r["download_ms"] for r in rows], "color": COLORS[1]}
     ],
-    "Waktu (ms)"
+    "Waktu (ms)",
+    x_label="Ukuran file"
 )
 
 print("\nSemua grafik SVG selesai dibuat.")

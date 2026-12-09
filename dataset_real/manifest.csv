@@ -1,0 +1,13 @@
+filename,format,relative_path,size_bytes,sha256,source,license
+sample.zip,zip,dataset_real/archives/sample.zip,701,453c339a0b468d205807ebc93c5d397f35f89c586b0a64462fd1e43e7b4d039f,https://github.com/domdomegg/sample-files,CC0 1.0 Universal
+sample.bin,bin,dataset_real/binary/sample.bin,1024,dc761be87e9ff415a33082940302ededec97d74149af0c5f421f7c709eb1a8a2,https://github.com/domdomegg/sample-files,CC0 1.0 Universal
+sample.csv,csv,dataset_real/csv/sample.csv,248,2e832d91de09770181495c8f78209ffe26231beb747a75e6f6f0b4e33f4e8c0d,https://github.com/domdomegg/sample-files,CC0 1.0 Universal
+sample.docx,docx,dataset_real/docx/sample.docx,1531,b87004e666c76a00b75c649e0f1dcd5f4d681e32c9443ff9d9817a92b6ab9e8b,https://github.com/domdomegg/sample-files,CC0 1.0 Universal
+sample.jpg,jpg,dataset_real/images/sample.jpg,2576,222b1b549832a367667d5e1188e1f3abcc43dc6576e4a6c09ed89356f66bf146,https://github.com/domdomegg/sample-files,CC0 1.0 Universal
+sample.png,png,dataset_real/images/sample.png,1071,a2401ebe06b762f8c883f6a9d4c7ae321c24607438cb7d80b3f8a7c90ac5ae4e,https://github.com/domdomegg/sample-files,CC0 1.0 Universal
+sample1_small.pdf,pdf,dataset_real/pdf/sample1_small.pdf,18404,e33f7d78153aeeacb4407c64d09d0cf9471a26e2b4ed9ee5cb048cdd7e7a70cf,https://github.com/domdomegg/sample-files,CC0 1.0 Universal
+sample2_med.pdf,pdf,dataset_real/pdf/sample2_med.pdf,6857157,ffb438a493e8abf13c49433954f25eaaf0b991abd43a4416d453852b9466d976,https://github.com/domdomegg/sample-files,CC0 1.0 Universal
+sample3_large.pdf,pdf,dataset_real/pdf/sample3_large.pdf,83587354,b34648c0f83f2ecc60e86db85a784e5f7d4bf795bd7b742db2990438c5995cd0,https://github.com/domdomegg/sample-files,CC0 1.0 Universal
+sample.pptx,pptx,dataset_real/presentations/sample.pptx,28351,e488791cabe24eb7608abb2276285468885f2c48a7b463c92b4bca8022d81189,https://github.com/domdomegg/sample-files,CC0 1.0 Universal
+sample.xlsx,xlsx,dataset_real/spreadsheets/sample.xlsx,2412,99ca23db1e5acb6596d58511d86513720a49e9901657bd91b818c9bc74c42b6c,https://github.com/domdomegg/sample-files,CC0 1.0 Universal
+sample.txt,txt,dataset_real/txt/sample.txt,220,bc85c6775dbd738ce5c90a235cee2d014bcf7c24f569423366d5298b7159e1bd,https://github.com/domdomegg/sample-files,CC0 1.0 Universal

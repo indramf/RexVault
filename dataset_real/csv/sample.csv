@@ -1,0 +1,6 @@
+id,name,email,age,department
+1,Alice Johnson,alice@example.com,28,Engineering
+2,Bob Smith,bob@example.com,34,Marketing
+3,Carol Williams,carol@example.com,29,Design
+4,David Brown,david@example.com,45,Engineering
+5,Eve Davis,eve@example.com,31,Sales

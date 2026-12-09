@@ -28,7 +28,7 @@
 <rect x="828.33" y="166.59" width="35.00" height="343.41" fill="#2878B5"/>
 <rect x="868.33" y="440.19" width="35.00" height="69.81" fill="#E87524"/>
 <rect x="908.33" y="302.57" width="35.00" height="207.43" fill="#32965A"/>
-<text x="575" y="555" text-anchor="middle" font-size="14">Ukuran kunci RSA</text>
+<text x="575" y="555" text-anchor="middle" font-size="14">Ukuran kunci RSA (bit)</text>
 <text x="25" y="315" font-size="13">Waktu (ms, skala logaritmik)</text>
 <rect x="220.0" y="590" width="16" height="16" fill="#2878B5"/>
 <text x="243.0" y="603" font-size="12">Key generation</text>

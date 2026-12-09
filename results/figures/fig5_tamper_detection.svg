@@ -34,7 +34,7 @@
 <rect x="868.33" y="115.00" width="35.00" height="395.00" fill="#32965A"/>
 <text x="988.6111111111111" y="535" text-anchor="middle" font-size="12">Tukar header</text>
 <rect x="971.11" y="115.00" width="35.00" height="395.00" fill="#32965A"/>
-<text x="575" y="555" text-anchor="middle" font-size="14">Ukuran kunci RSA</text>
+<text x="575" y="555" text-anchor="middle" font-size="14">Skenario pengujian</text>
 <text x="25" y="315" font-size="13">Persentase (%)</text>
 <rect x="440.0" y="590" width="16" height="16" fill="#32965A"/>
 <text x="463.0" y="603" font-size="12">Terdeteksi (%)</text>

@@ -28,8 +28,8 @@
 <text x="924.375" y="535" text-anchor="middle" font-size="12">100 MB</text>
 <rect x="886.88" y="249.22" width="35.00" height="260.78" fill="#2878B5"/>
 <rect x="926.88" y="210.28" width="35.00" height="299.72" fill="#E87524"/>
-<text x="575" y="555" text-anchor="middle" font-size="14">Ukuran kunci RSA</text>
-<text x="25" y="315" font-size="13">Throughput (MB/s)</text>
+<text x="575" y="555" text-anchor="middle" font-size="14">Ukuran file</text>
+<text x="25" y="315" font-size="13">Throughput (MiB/s)</text>
 <rect x="330.0" y="590" width="16" height="16" fill="#2878B5"/>
 <text x="353.0" y="603" font-size="12">Enkripsi</text>
 <rect x="550.0" y="590" width="16" height="16" fill="#E87524"/>

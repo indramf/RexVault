@@ -28,7 +28,7 @@
 <text x="924.375" y="535" text-anchor="middle" font-size="12">10MB</text>
 <rect x="886.88" y="285.10" width="35.00" height="224.90" fill="#2878B5"/>
 <rect x="926.88" y="459.11" width="35.00" height="50.89" fill="#E87524"/>
-<text x="575" y="555" text-anchor="middle" font-size="14">Ukuran kunci RSA</text>
+<text x="575" y="555" text-anchor="middle" font-size="14">Ukuran file</text>
 <text x="25" y="315" font-size="13">Waktu (ms)</text>
 <rect x="330.0" y="590" width="16" height="16" fill="#2878B5"/>
 <text x="353.0" y="603" font-size="12">Upload</text>

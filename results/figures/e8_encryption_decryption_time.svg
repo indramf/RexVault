@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="824" viewBox="0 0 1200 824">
+<rect width="100%" height="100%" fill="white"/>
+<text x="600.0" y="42" text-anchor="middle" font-family="Arial" font-size="25" font-weight="bold" fill="#203B65">Waktu Enkripsi dan Dekripsi Dataset E8</text>
+<rect x="300" y="70" width="15" height="15" fill="#203B65"/>
+<text x="323" y="83" font-family="Arial" font-size="14" fill="#64748B">Enkripsi</text>
+<rect x="510" y="70" width="15" height="15" fill="#38BDF8"/>
+<text x="533" y="83" font-family="Arial" font-size="14" fill="#64748B">Dekripsi</text>
+<line x1="300.00" y1="103" x2="300.00" y2="739" stroke="#E2E8F0" stroke-width="1"/>
+<text x="300.00" y="762" text-anchor="middle" font-family="Arial" font-size="13" fill="#64748B">0.0100</text>
+<line x1="490.00" y1="103" x2="490.00" y2="739" stroke="#E2E8F0" stroke-width="1"/>
+<text x="490.00" y="762" text-anchor="middle" font-family="Arial" font-size="13" fill="#64748B">0.1000</text>
+<line x1="680.00" y1="103" x2="680.00" y2="739" stroke="#E2E8F0" stroke-width="1"/>
+<text x="680.00" y="762" text-anchor="middle" font-family="Arial" font-size="13" fill="#64748B">1.00</text>
+<line x1="870.00" y1="103" x2="870.00" y2="739" stroke="#E2E8F0" stroke-width="1"/>
+<text x="870.00" y="762" text-anchor="middle" font-family="Arial" font-size="13" fill="#64748B">10.00</text>
+<line x1="1060.00" y1="103" x2="1060.00" y2="739" stroke="#E2E8F0" stroke-width="1"/>
+<text x="1060.00" y="762" text-anchor="middle" font-family="Arial" font-size="13" fill="#64748B">100.0</text>
+<text x="282" y="146.0" text-anchor="end" font-family="Arial" font-size="14" fill="#203B65">sample.zip</text>
+<rect x="300" y="126.00" width="100.49" height="13" rx="3" fill="#203B65"/>
+<text x="407.49" y="137.00" font-family="Arial" font-size="11" fill="#203B65">0.0338</text>
+<rect x="300" y="143.00" width="339.61" height="13" rx="3" fill="#38BDF8"/>
+<text x="646.61" y="154.00" font-family="Arial" font-size="11" fill="#203B65">0.6129</text>
+<text x="282" y="198.0" text-anchor="end" font-family="Arial" font-size="14" fill="#203B65">sample.bin</text>
+<rect x="300" y="178.00" width="102.66" height="13" rx="3" fill="#203B65"/>
+<text x="409.66" y="189.00" font-family="Arial" font-size="11" fill="#203B65">0.0347</text>
+<rect x="300" y="195.00" width="344.26" height="13" rx="3" fill="#38BDF8"/>
+<text x="651.26" y="206.00" font-family="Arial" font-size="11" fill="#203B65">0.6485</text>
+<text x="282" y="250.0" text-anchor="end" font-family="Arial" font-size="14" fill="#203B65">sample.csv</text>
+<rect x="300" y="230.00" width="101.71" height="13" rx="3" fill="#203B65"/>
+<text x="408.71" y="241.00" font-family="Arial" font-size="11" fill="#203B65">0.0343</text>
+<rect x="300" y="247.00" width="347.56" height="13" rx="3" fill="#38BDF8"/>
+<text x="654.56" y="258.00" font-family="Arial" font-size="11" fill="#203B65">0.6750</text>
+<text x="282" y="302.0" text-anchor="end" font-family="Arial" font-size="14" fill="#203B65">sample.docx</text>
+<rect x="300" y="282.00" width="102.66" height="13" rx="3" fill="#203B65"/>
+<text x="409.66" y="293.00" font-family="Arial" font-size="11" fill="#203B65">0.0347</text>
+<rect x="300" y="299.00" width="340.83" height="13" rx="3" fill="#38BDF8"/>
+<text x="647.83" y="310.00" font-family="Arial" font-size="11" fill="#203B65">0.6221</text>
+<text x="282" y="354.0" text-anchor="end" font-family="Arial" font-size="14" fill="#203B65">sample.jpg</text>
+<rect x="300" y="334.00" width="135.72" height="13" rx="3" fill="#203B65"/>
+<text x="442.72" y="345.00" font-family="Arial" font-size="11" fill="#203B65">0.0518</text>
+<rect x="300" y="351.00" width="357.67" height="13" rx="3" fill="#38BDF8"/>
+<text x="664.67" y="362.00" font-family="Arial" font-size="11" fill="#203B65">0.7629</text>
+<text x="282" y="406.0" text-anchor="end" font-family="Arial" font-size="14" fill="#203B65">sample.png</text>
+<rect x="300" y="386.00" width="136.99" height="13" rx="3" fill="#203B65"/>
+<text x="443.99" y="397.00" font-family="Arial" font-size="11" fill="#203B65">0.0526</text>
+<rect x="300" y="403.00" width="386.09" height="13" rx="3" fill="#38BDF8"/>
+<text x="693.09" y="414.00" font-family="Arial" font-size="11" fill="#203B65">1.08</text>
+<text x="282" y="458.0" text-anchor="end" font-family="Arial" font-size="14" fill="#203B65">sample1_small.pdf</text>
+<rect x="300" y="438.00" width="208.64" height="13" rx="3" fill="#203B65"/>
+<text x="515.64" y="449.00" font-family="Arial" font-size="11" fill="#203B65">0.1253</text>
+<rect x="300" y="455.00" width="345.59" height="13" rx="3" fill="#38BDF8"/>
+<text x="652.59" y="466.00" font-family="Arial" font-size="11" fill="#203B65">0.6591</text>
+<text x="282" y="510.0" text-anchor="end" font-family="Arial" font-size="14" fill="#203B65">sample2_med.pdf</text>
+<rect x="300" y="490.00" width="564.93" height="13" rx="3" fill="#203B65"/>
+<text x="871.93" y="501.00" font-family="Arial" font-size="11" fill="#203B65">9.40</text>
+<rect x="300" y="507.00" width="547.78" height="13" rx="3" fill="#38BDF8"/>
+<text x="854.78" y="518.00" font-family="Arial" font-size="11" fill="#203B65">7.64</text>
+<text x="282" y="562.0" text-anchor="end" font-family="Arial" font-size="14" fill="#203B65">sample3_large.pdf</text>
+<rect x="300" y="542.00" width="749.29" height="13" rx="3" fill="#203B65"/>
+<text x="1056.29" y="553.00" font-family="Arial" font-size="11" fill="#203B65">87.83</text>
+<rect x="300" y="559.00" width="752.48" height="13" rx="3" fill="#38BDF8"/>
+<text x="1059.48" y="570.00" font-family="Arial" font-size="11" fill="#203B65">91.29</text>
+<text x="282" y="614.0" text-anchor="end" font-family="Arial" font-size="14" fill="#203B65">sample.pptx</text>
+<rect x="300" y="594.00" width="117.83" height="13" rx="3" fill="#203B65"/>
+<text x="424.83" y="605.00" font-family="Arial" font-size="11" fill="#203B65">0.0417</text>
+<rect x="300" y="611.00" width="342.29" height="13" rx="3" fill="#38BDF8"/>
+<text x="649.29" y="622.00" font-family="Arial" font-size="11" fill="#203B65">0.6331</text>
+<text x="282" y="666.0" text-anchor="end" font-family="Arial" font-size="14" fill="#203B65">sample.xlsx</text>
+<rect x="300" y="646.00" width="114.60" height="13" rx="3" fill="#203B65"/>
+<text x="421.60" y="657.00" font-family="Arial" font-size="11" fill="#203B65">0.0401</text>
+<rect x="300" y="663.00" width="342.25" height="13" rx="3" fill="#38BDF8"/>
+<text x="649.25" y="674.00" font-family="Arial" font-size="11" fill="#203B65">0.6329</text>
+<text x="282" y="718.0" text-anchor="end" font-family="Arial" font-size="14" fill="#203B65">sample.txt</text>
+<rect x="300" y="698.00" width="105.24" height="13" rx="3" fill="#203B65"/>
+<text x="412.24" y="709.00" font-family="Arial" font-size="11" fill="#203B65">0.0358</text>
+<rect x="300" y="715.00" width="346.95" height="13" rx="3" fill="#38BDF8"/>
+<text x="653.95" y="726.00" font-family="Arial" font-size="11" fill="#203B65">0.6700</text>
+<text x="680.0" y="802" text-anchor="middle" font-family="Arial" font-size="15" fill="#203B65">Waktu (ms) (skala logaritmik)</text>
+</svg>

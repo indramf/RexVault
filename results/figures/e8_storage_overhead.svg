@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="824" viewBox="0 0 1200 824">
+<rect width="100%" height="100%" fill="white"/>
+<text x="600.0" y="42" text-anchor="middle" font-family="Arial" font-size="25" font-weight="bold" fill="#203B65">Persentase Overhead Penyimpanan Dataset E8</text>
+<rect x="300" y="70" width="15" height="15" fill="#38BDF8"/>
+<text x="323" y="83" font-family="Arial" font-size="14" fill="#64748B">Overhead</text>
+<line x1="300.00" y1="103" x2="300.00" y2="739" stroke="#E2E8F0" stroke-width="1"/>
+<text x="300.00" y="762" text-anchor="middle" font-family="Arial" font-size="13" fill="#64748B">0.0001</text>
+<line x1="408.57" y1="103" x2="408.57" y2="739" stroke="#E2E8F0" stroke-width="1"/>
+<text x="408.57" y="762" text-anchor="middle" font-family="Arial" font-size="13" fill="#64748B">0.0010</text>
+<line x1="517.14" y1="103" x2="517.14" y2="739" stroke="#E2E8F0" stroke-width="1"/>
+<text x="517.14" y="762" text-anchor="middle" font-family="Arial" font-size="13" fill="#64748B">0.0100</text>
+<line x1="625.71" y1="103" x2="625.71" y2="739" stroke="#E2E8F0" stroke-width="1"/>
+<text x="625.71" y="762" text-anchor="middle" font-family="Arial" font-size="13" fill="#64748B">0.1000</text>
+<line x1="734.29" y1="103" x2="734.29" y2="739" stroke="#E2E8F0" stroke-width="1"/>
+<text x="734.29" y="762" text-anchor="middle" font-family="Arial" font-size="13" fill="#64748B">1.00</text>
+<line x1="842.86" y1="103" x2="842.86" y2="739" stroke="#E2E8F0" stroke-width="1"/>
+<text x="842.86" y="762" text-anchor="middle" font-family="Arial" font-size="13" fill="#64748B">10.00</text>
+<line x1="951.43" y1="103" x2="951.43" y2="739" stroke="#E2E8F0" stroke-width="1"/>
+<text x="951.43" y="762" text-anchor="middle" font-family="Arial" font-size="13" fill="#64748B">100.0</text>
+<line x1="1060.00" y1="103" x2="1060.00" y2="739" stroke="#E2E8F0" stroke-width="1"/>
+<text x="1060.00" y="762" text-anchor="middle" font-family="Arial" font-size="13" fill="#64748B">1,000.0</text>
+<text x="282" y="146.0" text-anchor="end" font-family="Arial" font-size="14" fill="#203B65">sample.zip</text>
+<rect x="300" y="134.50" width="609.81" height="13" rx="3" fill="#38BDF8"/>
+<text x="916.81" y="145.50" font-family="Arial" font-size="11" fill="#203B65">41.37</text>
+<text x="282" y="198.0" text-anchor="end" font-family="Arial" font-size="14" fill="#203B65">sample.bin</text>
+<rect x="300" y="186.50" width="591.94" height="13" rx="3" fill="#38BDF8"/>
+<text x="898.94" y="197.50" font-family="Arial" font-size="11" fill="#203B65">28.32</text>
+<text x="282" y="250.0" text-anchor="end" font-family="Arial" font-size="14" fill="#203B65">sample.csv</text>
+<rect x="300" y="238.50" width="658.81" height="13" rx="3" fill="#38BDF8"/>
+<text x="965.81" y="249.50" font-family="Arial" font-size="11" fill="#203B65">116.9</text>
+<text x="282" y="302.0" text-anchor="end" font-family="Arial" font-size="14" fill="#203B65">sample.docx</text>
+<rect x="300" y="290.50" width="572.98" height="13" rx="3" fill="#38BDF8"/>
+<text x="879.98" y="301.50" font-family="Arial" font-size="11" fill="#203B65">18.94</text>
+<text x="282" y="354.0" text-anchor="end" font-family="Arial" font-size="14" fill="#203B65">sample.jpg</text>
+<rect x="300" y="342.50" width="548.44" height="13" rx="3" fill="#38BDF8"/>
+<text x="855.44" y="353.50" font-family="Arial" font-size="11" fill="#203B65">11.26</text>
+<text x="282" y="406.0" text-anchor="end" font-family="Arial" font-size="14" fill="#203B65">sample.png</text>
+<rect x="300" y="394.50" width="589.83" height="13" rx="3" fill="#38BDF8"/>
+<text x="896.83" y="405.50" font-family="Arial" font-size="11" fill="#203B65">27.08</text>
+<text x="282" y="458.0" text-anchor="end" font-family="Arial" font-size="14" fill="#203B65">sample1_small.pdf</text>
+<rect x="300" y="446.50" width="455.73" height="13" rx="3" fill="#38BDF8"/>
+<text x="762.73" y="457.50" font-family="Arial" font-size="11" fill="#203B65">1.58</text>
+<text x="282" y="510.0" text-anchor="end" font-family="Arial" font-size="14" fill="#203B65">sample2_med.pdf</text>
+<rect x="300" y="498.50" width="176.56" height="13" rx="3" fill="#38BDF8"/>
+<text x="483.56" y="509.50" font-family="Arial" font-size="11" fill="#203B65">0.0042</text>
+<text x="282" y="562.0" text-anchor="end" font-family="Arial" font-size="14" fill="#203B65">sample3_large.pdf</text>
+<rect x="300" y="550.50" width="58.66" height="13" rx="3" fill="#38BDF8"/>
+<text x="365.66" y="561.50" font-family="Arial" font-size="11" fill="#203B65">0.0003</text>
+<text x="282" y="614.0" text-anchor="end" font-family="Arial" font-size="14" fill="#203B65">sample.pptx</text>
+<rect x="300" y="602.50" width="435.35" height="13" rx="3" fill="#38BDF8"/>
+<text x="742.35" y="613.50" font-family="Arial" font-size="11" fill="#203B65">1.02</text>
+<text x="282" y="666.0" text-anchor="end" font-family="Arial" font-size="14" fill="#203B65">sample.xlsx</text>
+<rect x="300" y="654.50" width="551.55" height="13" rx="3" fill="#38BDF8"/>
+<text x="858.55" y="665.50" font-family="Arial" font-size="11" fill="#203B65">12.02</text>
+<text x="282" y="718.0" text-anchor="end" font-family="Arial" font-size="14" fill="#203B65">sample.txt</text>
+<rect x="300" y="706.50" width="664.45" height="13" rx="3" fill="#38BDF8"/>
+<text x="971.45" y="717.50" font-family="Arial" font-size="11" fill="#203B65">131.8</text>
+<text x="680.0" y="802" text-anchor="middle" font-family="Arial" font-size="15" fill="#203B65">Overhead (%) (skala logaritmik)</text>
+</svg>
